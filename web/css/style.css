@@ -1,0 +1,685 @@
+/* ===== Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Body ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    color: #333;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.section {
+    flex: 1;
+}
+
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(90deg, #002b5c, #004080);
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* ===== Banner ===== */
+.banner img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* ===== Section ===== */
+.section {
+    padding: 40px 10%;
+}
+
+.section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #002b5c;
+}
+
+/* ===== Cards ===== */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card p {
+    padding: 15px;
+    font-weight: 500;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #002b5c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .banner img {
+        height: 250px;
+    }
+}
+/* ===== Director (ผอ.) ===== */
+.director {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.director img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.name-box {
+    background: #2f3e4d;
+    color: white;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+/* ===== รองผอ. Grid ===== */
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.admin-card {
+    text-align: center;
+    transition: 0.3s;
+}
+
+.admin-card:hover {
+    transform: translateY(-8px);
+}
+
+
+.admin-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.admin-card:hover img {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+/* ===== Director ===== */
+/* ===== Director ===== */
+.director {
+    width: 250px;
+    margin: 0 auto 50px auto;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.director img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+    display: block;
+}
+
+.director .name-box {
+    background: #2f3e4d;
+    color: white;
+    padding: 12px;
+    border-radius: 0 0 10px 10px;
+}
+
+
+.director:hover {
+    transform: translateY(-8px);
+}
+
+/* ===== Header Layout ใหม่ ===== */
+
+.main-header {
+    background: #0d3b66;
+    padding: 15px 5%;
+    color: white;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.title-nav {
+    text-align: right;
+}
+
+.title-nav h1 {
+    margin-bottom: 5px;
+}
+
+.title-nav nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-weight: 500;
+}
+
+.title-nav nav a:hover {
+    color: #ffd700;
+}
+/* ===== Header โทนน้ำเงินเดิม ===== */
+
+.top-header {
+    background: #0d3b66;
+    padding: 10px 5%;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+
+
+
+.header-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* โลโก้ + ชื่อ */
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.brand-text h2 {
+    font-size: 18px;
+    margin: 0;
+    color: white;
+}
+
+.brand-text span {
+    font-size: 12px;
+    color: #cfd8dc;
+}
+
+/* เมนู */
+.main-nav a {
+    text-decoration: none;
+    color: white;
+    padding: 10px 15px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    background: rgba(255,255,255,0.2);
+    border-radius: 4px;
+}
+
+/* เมนู active */
+.main-nav .active {
+    background: #001f3f;   /* น้ำเงินเข้มกว่า */
+    border-radius: 4px;
+}
+html {
+    scrollbar-gutter: stable;
+}
+/* ===== Responsive Header ===== */
+@media (max-width: 1024px) {
+    .header-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .main-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .main-nav a {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+}
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+/* ===== Dropdown เมนู (CSS ล้วน) ===== */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropbtn {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #0d3b66;
+    min-width: 260px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+.dropdown-content a {
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    font-size: 13px;
+}
+
+.dropdown-content a:hover {
+    background-color: #001f3f;
+}
+
+/* hover แล้วค่อยแสดง */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+
+/* ===== ข่าว ===== */
+.section-title {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #002b5c;
+}
+
+.news-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.news-main, .news-card, .student-main {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.news-main img,
+.news-card img,
+.student-main img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.news-main {
+    height: 320px;
+}
+
+.news-side {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.news-card {
+    height: 100px;
+}
+
+.news-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 15px;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+    color: white;
+}
+
+.news-overlay.small {
+    padding: 10px;
+    font-size: 13px;
+}
+
+.tag {
+    background: #8b0000;
+    padding: 3px 8px;
+    font-size: 12px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+.tag.purple {
+    background: #5a2d82;
+}
+
+/* ข่าวนักเรียน */
+.student-news {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.student-main {
+    height: 280px;
+}
+
+.student-grid {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 15px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .news-top,
+    .student-news {
+        grid-template-columns: 1fr;
+    }
+
+    .news-side,
+    .student-grid {
+        grid-template-rows: auto;
+    }
+
+    .news-card {
+        height: 140px;
+    }
+}
+/* ===== Student Dropdown Menu ===== */
+.student-menu {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.student-menu details {
+    background: white;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.student-menu summary {
+    padding: 14px 18px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+}
+
+.student-menu summary::after {
+    content: "›";
+    position: absolute;
+    right: 18px;
+    transform: rotate(90deg);
+    transition: 0.3s;
+}
+
+.student-menu details[open] summary::after {
+    transform: rotate(-90deg);
+}
+
+.student-menu a {
+    display: block;
+    padding: 12px 20px;
+    border-top: 1px solid #eee;
+    text-decoration: none;
+    color: #002b5c;
+    font-size: 14px;
+}
+
+.student-menu a:hover {
+    background: #f4f6f9;
+}
+/* ===== Dropdown บน Navbar (Click ไม่ใช้ JS) ===== */
+.nav-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.nav-dropdown summary {
+    list-style: none;
+}
+
+.nav-dropdown summary::-webkit-details-marker {
+    display: none;
+}
+
+.nav-link {
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.nav-dropdown[open] .nav-link,
+.nav-link.active {
+    background: #001f3f;
+    border-radius: 4px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #0d3b66;
+    min-width: 260px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+    z-index: 999;
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 10px 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.dropdown-menu a:hover {
+    background: #001f3f;
+}
+/* ===== Hover Popup Effect ===== */
+.news-card,
+.news-main,
+.student-main {
+    transition: 0.3s ease;
+}
+
+/* ยกการ์ด */
+.news-card:hover,
+.news-main:hover,
+.student-main:hover {
+    transform: translateY(-8px);
+}
+
+/* ซูมรูป */
+.news-card img,
+.news-main img,
+.student-main img {
+    transition: 0.3s ease;
+}
+
+.news-card:hover img,
+.news-main:hover img,
+.student-main:hover img {
+    transform: scale(1.08);
+}
+
+/* ทำ overlay ชัดขึ้น */
+.news-overlay {
+    transition: 0.3s ease;
+}
+
+.news-card:hover .news-overlay,
+.news-main:hover .news-overlay,
+.student-main:hover .news-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+}
+/* ===== Hover Popup + Shadow Effect ===== */
+.news-card,
+.news-main,
+.student-main {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ตอนเอาเมาส์ชี้ */
+.news-card:hover,
+.news-main:hover,
+.student-main:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* รูปซูม */
+.news-card img,
+.news-main img,
+.student-main img {
+    transition: transform 0.3s ease;
+}
+
+.news-card:hover img,
+.news-main:hover img,
+.student-main:hover img {
+    transform: scale(1.08);
+}
+
+/* overlay ชัดขึ้น */
+.news-overlay {
+    transition: background 0.3s ease;
+}
+
+.news-card:hover .news-overlay,
+.news-main:hover .news-overlay,
+.student-main:hover .news-overlay {
+    background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+}
+/* ===== Courses Grid ===== */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.course-card {
+    background: #f1f1f1;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    transition: 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.25);
+}
+
+.course-card h3 {
+    margin-bottom: 10px;
+    color: #002b5c;
+    font-size: 18px;
+}
+
+.course-card p {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.course-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.course-buttons span {
+    background: #002b5c;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+}
